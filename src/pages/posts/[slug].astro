@@ -22,7 +22,7 @@ const { Content, headings } = await render(entry);
 const { title, description, tags, date, thumbnail } = entry.data;
 ---
 
-<Layout pageTitle={`${title} — lxuu.dev`}>
+<Layout pageTitle={`${title} — lxuu.dev`} thumbnail={thumbnail}>
   <ArticleLayout
     target='posts'
     slug={entry.id}

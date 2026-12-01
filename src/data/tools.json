@@ -1,8 +1,8 @@
 {
-  "tagline": "What runs under the hood.",
+  "tagline": "My Arch Linux desktop, from the Hyprland session to the terminal prompt.",
   "screenshot": {
     "src": "https://raw.githubusercontent.com/luxuling/dotfiles/refs/heads/main/assets/ss.png",
-    "alt": "My Linux desktop setup",
+    "alt": "My Arch Linux desktop running Hyprland with the GrokNight theme",
     "caption": "arch + hyprland, monochrome groknight"
   },
   "whyLinux": [
@@ -14,73 +14,73 @@
       "category": "OS",
       "name": "Arch Linux",
       "href": "https://archlinux.org/",
-      "description": "Rolling release distro. Minimal base, you build exactly what you want on top of it."
+      "description": "The base system for my Hyprland desktop."
     },
     {
-      "category": "Editor",
-      "name": "NeoVim",
-      "href": "https://neovim.io/",
-      "description": "Modal editor. Steep curve, high ceiling. Fast and keyboard-driven."
+      "category": "Window manager",
+      "name": "Hyprland",
+      "href": "https://github.com/luxuling/dotfiles/tree/main/packages/hypr",
+      "description": "My window bindings live in Lua. Alt + Return opens Ghostty and Alt + E opens Thunar."
+    },
+    {
+      "category": "Desktop shell",
+      "name": "Quickshell",
+      "href": "https://github.com/luxuling/dotfiles/tree/main/packages/quickshell",
+      "description": "The notch handles notifications and shows my Claude Code and Grok Build sessions. Alt + Space opens its app launcher and Alt + T opens its project picker."
     },
     {
       "category": "Terminal",
       "name": "Ghostty",
-      "href": "https://ghostty.org/",
-      "description": "Fast native terminal with custom shader support. Running a glow shader on top for that extra character bloom."
+      "href": "https://github.com/luxuling/dotfiles/tree/main/packages/ghostty",
+      "description": "A translucent terminal with background blur and a block cursor."
     },
     {
       "category": "Shell",
       "name": "Zsh + Starship",
-      "href": "https://starship.rs/",
-      "description": "Zsh for the shell, Starship for a minimal and fast cross-shell prompt."
+      "href": "https://github.com/luxuling/dotfiles/tree/main/packages/starship",
+      "description": "My prompt puts the working directory, Git branch and working tree status on their own line."
     },
     {
-      "category": "Window Manager",
-      "name": "Hyprland",
-      "href": "https://hyprland.org/",
-      "description": "Dynamic tiling Wayland compositor. Smooth animations, highly configurable."
+      "category": "Editor",
+      "name": "Neovim",
+      "href": "https://github.com/luxuling/dotfiles/tree/main/packages/nvim",
+      "description": "I use Telescope to find files and Harpoon to jump between them."
     },
     {
-      "category": "Terminal Multiplexer",
-      "name": "Tmux",
-      "href": "https://github.com/tmux/tmux",
-      "description": "Session and window management inside the terminal. Keeps workflows persistent."
+      "category": "Terminal multiplexer",
+      "name": "tmux",
+      "href": "https://github.com/luxuling/dotfiles/tree/main/packages/scripts",
+      "description": "My coding script opens a tmux session for each project so I can pick up where I left off."
     },
     {
-      "category": "Bar",
-      "name": "Waybar",
-      "href": "https://github.com/Alexays/Waybar",
-      "description": "Wayland status bar. Shows what matters, hides the rest."
+      "category": "Wallpaper and lock screen",
+      "name": "hyprpaper + hyprlock",
+      "href": "https://github.com/luxuling/dotfiles/tree/main/packages/hypr",
+      "description": "Alt + W opens the wallpaper picker. The desktop and lock screen both use the image I select."
     },
     {
-      "category": "App Launcher",
-      "name": "Rofi",
-      "href": "https://github.com/davatorium/rofi",
-      "description": "Keyboard-driven application launcher and switcher."
+      "category": "Desktop theme",
+      "name": "Orchis-Grey",
+      "href": "https://github.com/luxuling/dotfiles/tree/main/packages/gtk",
+      "description": "GTK apps use the grey theme and the retrosmart cursor."
     },
     {
-      "category": "Notifications",
-      "name": "Swaync",
-      "href": "https://github.com/ErikReider/SwayNotificationCenter",
-      "description": "Notification daemon with a clean notification center panel."
+      "category": "Terminal font",
+      "name": "Maple Mono NF CN",
+      "href": "https://github.com/luxuling/dotfiles/tree/main/packages/ghostty",
+      "description": "Ghostty uses the SemiBold face at 10 pt."
     },
     {
-      "category": "Wallpaper",
-      "name": "Hyprpaper",
-      "href": "https://github.com/hyprwm/hyprpaper",
-      "description": "Hyprland-native wallpaper utility. Fast, wayland-native, no flicker on workspace switch."
+      "category": "Browser",
+      "name": "Helium",
+      "href": "https://github.com/luxuling/dotfiles/tree/main/packages/helium",
+      "description": "A browser flag keeps picture-in-picture playing when I switch workspaces."
     },
     {
-      "category": "Lock Screen",
-      "name": "Hyprlock",
-      "href": "https://github.com/hyprwm/hyprlock",
-      "description": "Hyprland-native lock screen. Minimal and consistent with the rest of the setup."
-    },
-    {
-      "category": "Font",
-      "name": "Maple Mono",
-      "href": "https://github.com/subframe7536/maple-font",
-      "description": "Monospace font with ligatures. Readable at small sizes in both the editor and terminal."
+      "category": "Dotfiles",
+      "name": "GNU Stow",
+      "href": "https://github.com/luxuling/dotfiles",
+      "description": "Each config has its own package. The install script uses Stow to link those files into my home directory."
     }
   ]
 }

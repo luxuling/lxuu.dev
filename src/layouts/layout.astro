@@ -10,11 +10,12 @@ import { resolveSiteUrl } from '@/utils/site-url';
 
 interface Props {
   pageTitle?: string;
+  thumbnail?: string | null;
 }
 
-const { pageTitle } = Astro.props;
+const { pageTitle, thumbnail } = Astro.props;
 const siteUrl = resolveSiteUrl(Astro.url);
-const ogImage = `${siteUrl}/og.png`;
+const ogImage = new URL(thumbnail || '/og.png', siteUrl).href;
 ---
 
 <!doctype html>
@@ -31,8 +32,12 @@ const ogImage = `${siteUrl}/og.png`;
     <meta property='og:title' content={pageTitle} />
     <meta property='og:url' content={`${siteUrl}${Astro.url.pathname}`} />
     <meta property='og:image' content={ogImage} />
-    <meta property='og:image:width' content='1200' />
-    <meta property='og:image:height' content='630' />
+    {!thumbnail && (
+      <>
+        <meta property='og:image:width' content='1200' />
+        <meta property='og:image:height' content='630' />
+      </>
+    )}
     <meta name='twitter:card' content='summary_large_image' />
     <meta name='twitter:image' content={ogImage} />
     <ClientRouter />

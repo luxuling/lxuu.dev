@@ -27,10 +27,10 @@ export const SOCIAL_LINKS = [
     href: 'https://www.instagram.com/lxuu.dev/',
   },
   {
-    key: 'th',
-    label: 'threads',
-    handle: 'yap on threads',
-    href: 'https://www.threads.com/@lxuu.dev',
+    key: 'yt',
+    label: 'youtube',
+    handle: '@lxuu_dev',
+    href: 'https://www.youtube.com/@lxuu_dev',
   },
 ];
 
