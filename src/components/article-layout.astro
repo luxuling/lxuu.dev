@@ -22,7 +22,7 @@ const { target, slug, title, description, tags, thumbnail, tocItems } =
 ---
 
 <Page>
-  <div class='flex lg:gap-16'>
+  <div class='flex flex-col lg:flex-row lg:gap-16'>
     <article class='flex min-w-0 flex-1 flex-col gap-8 lg:max-w-174'>
       <header class='flex flex-col gap-3'>
         <a
@@ -70,8 +70,8 @@ const { target, slug, title, description, tags, thumbnail, tocItems } =
     </article>
 
     {tocItems.length > 0 && (
-      <aside class='lg:w-50 lg:shrink-0'>
-        <div class='sticky top-24'>
+      <aside class='max-lg:sticky max-lg:bottom-4 max-lg:z-30 max-lg:mt-4 max-lg:self-end lg:w-50 lg:shrink-0'>
+        <div class='lg:sticky lg:top-24'>
           <TableOfContents client:load items={tocItems} />
         </div>
       </aside>

@@ -102,7 +102,7 @@ export const TableOfContents = ({ items }: Props) => {
           onClick={modal.toggle}
           aria-expanded={modal.isOpen}
           aria-controls='toc-modal'
-          className='fixed right-4 bottom-4 z-30 cursor-pointer bg-fg px-4 py-2 text-small text-bg'
+          className='cursor-pointer bg-fg px-4 py-2 text-small text-bg'
         >
           [≣] contents
         </button>
